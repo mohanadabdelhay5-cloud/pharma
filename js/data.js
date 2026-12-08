@@ -44,3 +44,17 @@ calamine:{name:"Calamine Lotion",kind:"Indiffusible solids",present:60,req:30,v0
  ["Adjust to volume with the vehicle","",{c:1}],["Transfer to a clean bottle; stick the RED label (external use only)","Also: shake before use.",{}]],
  decoys:[["Skip the suspending agent","Calamine and zinc oxide are indiffusible: without a suspending agent they will not stay evenly distributed long enough for a uniform dose."],["Stick a white label (internal use)","This lotion is for external use only: red label."],["Add the calcium hydroxide solution before grinding the powders","Powders are ground fine first, then levigated with glycerin."]]}
 };
+
+/* Arabic explanations (summaries of the lecture data above). */
+const AR={
+cc:"<b>معلق كربونات الكالسيوم</b> فيه مسحوقين <b>diffusible</b>: كربونات الكالسيوم وكربونات الماغنسيوم الخفيفة. مش بيدوبوا، بس لما نرج الزجاجة بيفضلوا منتشرين في السائل وقت كفاية نقيس فيه الجرعة. بيكربونات الصوديوم بتدوب الأول في ¾ الـ vehicle، والمساحيق بتتخلط ناشفة في هون بورسلين وبعدين تتعمل paste بالشراب. المحلول بيتضاف <b>جزء جزء</b> عشان ميعملش تكتلات.<br>الحساب: Factor = 90 ÷ 150 = <b>0.6</b>، وكل مادة تتضرب في 0.6.",
+kaolin:"<b>معلق الكاولين</b>: الكاولين الخفيف <b>adsorbent</b> بيستخدم في التسمم الغذائي، ومعاه كربونات الماغنسيوم الخفيفة (adsorbent ومضاد حموضة). الاتنين <b>diffusible</b> ومش بيدوبوا. بيكربونات الصوديوم (مضاد حموضة) بتدوب الأول في ¾ الـ vehicle، والـ chloroform water هنا preservative ومكسب طعم.<br>الحساب: Factor = 60 ÷ 100 = <b>0.6</b>.",
+calamine:"<b>لوشن الكالامين</b>: الكالامين وأكسيد الزنك مواد <b>indiffusible</b>، يعني بتترسب بسرعة، فلازم <b>suspending agent</b> (Sodium CMC) يزود لزوجة الـ vehicle ويبطّأ الترسيب. المساحيق بتتطحن في هون زجاج، وبعدين تتعمل paste بالجليسرين. اللوشن ده <b>للاستعمال الخارجي بس</b>، عشان كده الـ label <b>أحمر</b>.<br>الحساب: Factor = 30 ÷ 60 = <b>0.5</b>."
+};
+const LABEL={cc:["White","Internal use"],kaolin:["White","Internal use"],calamine:["Red","External use only"]};
+
+/* Emulsions: primary emulsion ratio oil : water : gum (oil and water by volume, gum by weight). Values from the lecture preview. */
+const EMUL={
+castor:{name:"Castor Oil Emulsion",oil:"Castor oil",oilKind:"Fixed oil",ratio:[4,2,1],present:100,req:30,oilQ:12,gumQ:3},
+paraffin:{name:"Liquid Paraffin Emulsion",oil:"Liquid paraffin",oilKind:"Mineral oil",ratio:[3,2,1],present:50,req:60,oilQ:6,gumQ:2}
+};
